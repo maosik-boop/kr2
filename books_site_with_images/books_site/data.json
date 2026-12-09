@@ -105,7 +105,9 @@
     "fullName": "Архипова Ольга Константиновна",
     "email": "okarkhipova@edu.hse.ru",
     "group": "Б25ДЗ25",
-    "photo": "https://files.mediiia.ru/avatarimages/338/e6b7188a9bd24a9497057014a167153b/30c5735021b04b6f895faa8b7c71f3c4_orig.jpg"
+    "photo": "https://files.mediiia.ru/avatarimages/338/e6b7188a9bd24a9497057014a167153b/30c5735021b04b6f895faa8b7c71f3c4_orig.jpg",
+    "control1": "https://github.com/maosik-boop/kr1",
+    "control2": "https://github.com/maosik-boop/kr2"
   },
   "program": {
     "name": "Гейм-дизайн",
