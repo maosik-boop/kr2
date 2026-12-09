@@ -1,0 +1,127 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Мастер и Маргарита",
+      "author": "М. А. Булгаков",
+      "year": 1967,
+      "genre": "Роман",
+      "pages": 480,
+      "description": "Классика русской литературы о добре, зле и любви.",
+      "img": "https://cdn.eksmo.ru/v2/ITD000000001396466/COVER/cover1__w820.jpg"
+    },
+    {
+      "id": 2,
+      "title": "1984",
+      "author": "Джордж Оруэлл",
+      "year": 1949,
+      "genre": "Антиутопия",
+      "pages": 320,
+      "description": "О тоталитарном обществе и контроле над мыслями.",
+      "img": "https://avatars.mds.yandex.net/i?id=4c1d4a05e6b400bcacc0cdb03f3780c2bd60fee0-5163423-images-thumbs&n=13"
+    },
+    {
+      "id": 3,
+      "title": "Маленький принц",
+      "author": "Антуан де Сент-Экзюпери",
+      "year": 1943,
+      "genre": "Сказка",
+      "pages": 96,
+      "description": "Философская сказка о дружбе, ответственности и смысле жизни.",
+      "img": "https://avatars.mds.yandex.net/i?id=80d76cdc9481beeab487bd643a91314f510e0bcd-10313458-images-thumbs&n=13"
+    },
+    {
+      "id": 4,
+      "title": "Преступление и наказание",
+      "author": "Ф. М. Достоевский",
+      "year": 1866,
+      "genre": "Роман",
+      "pages": 672,
+      "description": "Глубокий психологический роман о морали и искуплении.",
+      "img": "https://avatars.mds.yandex.net/i?id=5cacdd6319bead2535757c521bee2f100c5525c0-5236318-images-thumbs&n=13"
+    },
+    {
+      "id": 5,
+      "title": "Гарри Поттер и философский камень",
+      "author": "Дж. К. Роулинг",
+      "year": 1997,
+      "genre": "Фэнтези",
+      "pages": 399,
+      "description": "Начало истории о юном волшебнике.",
+      "img": "https://avatars.mds.yandex.net/i?id=39301bd5c680a199ec4a60b4d2243caba64b9203-17021924-images-thumbs&n=13"
+    },
+    {
+      "id": 6,
+      "title": "Три товарища",
+      "author": "Эрих Мария Ремарк",
+      "year": 1936,
+      "genre": "Роман",
+      "pages": 480,
+      "description": "О дружбе, любви и жизни после войны.",
+      "img": "https://avatars.mds.yandex.net/i?id=ca6dbab46fa0624be99ffca019e2a3a3fca5613b-4055751-images-thumbs&n=13"
+    },
+    {
+      "id": 7,
+      "title": "Алхимик",
+      "author": "Пауло Коэльо",
+      "year": 1988,
+      "genre": "Притча",
+      "pages": 224,
+      "description": "Путешествие к своей мечте и предназначению.",
+      "img": "https://avatars.mds.yandex.net/i?id=b4471a8e88e1d4999700b0f55e3b115e012484d8-5235511-images-thumbs&n=13"
+    },
+    {
+      "id": 8,
+      "title": "Шерлок Холмс: Полное собрание",
+      "author": "Артур Конан Дойл",
+      "year": 1892,
+      "genre": "Детектив",
+      "pages": 900,
+      "description": "Классические детективные истории.",
+      "img": "https://avatars.mds.yandex.net/i?id=2021390c901dff1a92d3b4189c34b2d1a6095482-4283505-images-thumbs&n=13"
+    },
+    {
+      "id": 9,
+      "title": "Война и мир",
+      "author": "Л. Н. Толстой",
+      "year": 1869,
+      "genre": "Эпопея",
+      "pages": 1300,
+      "description": "Масштабный роман о России начала XIX века.",
+      "img": "https://avatars.mds.yandex.net/i?id=80300c4bcf3e974e5abf51eccee829d3be06a61d-10414170-images-thumbs&n=13"
+    },
+    {
+      "id": 10,
+      "title": "Убить пересмешника",
+      "author": "Харпер Ли",
+      "year": 1960,
+      "genre": "Роман",
+      "pages": 416,
+      "description": "О справедливости, предрассудках и взрослении.",
+      "img": "https://avatars.mds.yandex.net/i?id=3627e1f7fb584fdc7fef2c520660acef1bd38403-5098586-images-thumbs&n=13"
+    }
+  ],
+  "student": {
+    "fullName": "Архипова Ольга Константиновна",
+    "email": "okarkhipova@edu.hse.ru",
+    "group": "Б25ДЗ25",
+    "photo": "https://files.mediiia.ru/avatarimages/338/e6b7188a9bd24a9497057014a167153b/30c5735021b04b6f895faa8b7c71f3c4_orig.jpg"
+  },
+  "program": {
+    "name": "Гейм-дизайн",
+    "description": "Профиль бакалавриата Школы дизайна НИУ ВШЭ (направление 54.03.01 «Дизайн»). Сегодня видеоигры — это больше, чем развлечение: сложная модель, отражающая человеческие взаимоотношения и общественные процессы. Гейм-дизайнер придумывает правила игры, персонажей, историю, атмосферу и настроение. Профессия соединяет искусство и технологии.",
+    "link": "https://design.hse.ru/ba/design/game",
+    "head": {
+      "fullName": "Анатолий Казаков",
+      "email": "design@hse.ru",
+      "photo": "https://design.hse.ru/system/tt_people/card_images/000/000/270/medium/Anatoly_Kazakov_web.jpg?1721145917",
+      "page": "https://design.hse.ru/dir/game-design"
+    },
+    "manager": {
+      "fullName": "Матвиенко Бамба Владимировна",
+      "email": "design@hse.ru",
+      "photo": "https://design.hse.ru/system/widget_fields/field_attachments/000/030/977/large_80/Матвиенко-Бамба_IMG_6466а.jpg?1721147910",
+      "page": "https://design.hse.ru/ba/design/game"
+    }
+  }
+}

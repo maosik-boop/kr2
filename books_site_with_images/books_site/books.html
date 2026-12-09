@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книги — Читай с Ольгой</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html">Главная</a>
+      <a href="books.html" class="current">Книги</a>
+      <a href="program.html">О программе и студенте</a>
+      <a href="tips.html">Советы</a>
+      <a href="form.html">Форма</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-nav">
+      <a href="#section1">Раздел 1. Классика</a>
+      <a href="#section2">Раздел 2. Современное</a>
+      <a href="#top">К началу</a>
+    </div>
+
+    <h1 id="top">Моя коллекция книг</h1>
+    <p>Данные о книгах считываются из файла <code>data.json</code>. Ниже — 10 повторяющихся блоков.</p>
+
+    <h2 id="section1">Раздел 1. Классика и проверенное временем</h2>
+    <div class="books-grid" id="classic-books"></div>
+
+    <h2 id="section2">Раздел 2. Остальные произведения</h2>
+    <div class="books-grid" id="other-books"></div>
+  </div>
+
+  <footer>© 2026 Архипова О.К. | Учебный проект</footer>
+
+  <script>
+    function renderBook(book) {
+      return `
+        <article class="book-card">
+          <img class="book-cover" src="${book.img}" alt="${book.title}">
+          <div class="title">${book.title}</div>
+          <div class="meta">${book.author} · ${book.year} · ${book.genre} · ${book.pages} стр.</div>
+          <div class="desc">${book.description}</div>
+        </article>
+      `;
+    }
+
+    fetch('data.json')
+      .then(response => response.json())
+      .then(data => {
+        const books = data.books;
+        const classicIds = [1, 3, 4, 6, 9];
+        const classic = books.filter(b => classicIds.includes(b.id));
+        const other = books.filter(b => !classicIds.includes(b.id));
+
+        document.getElementById('classic-books').innerHTML = classic.map(renderBook).join('');
+        document.getElementById('other-books').innerHTML = other.map(renderBook).join('');
+      })
+      .catch(err => {
+        document.getElementById('classic-books').innerHTML = '<p>Ошибка загрузки данных из data.json</p>';
+        console.error(err);
+      });
+  </script>
+</body>
+</html>

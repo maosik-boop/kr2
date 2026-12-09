@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О программе и студенте — Читай с Ольгой</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html">Главная</a>
+      <a href="books.html">Книги</a>
+      <a href="program.html" class="current">О программе и студенте</a>
+      <a href="tips.html">Советы</a>
+      <a href="form.html">Форма</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-nav">
+      <a href="#program">Образовательная программа</a>
+      <a href="#student">Студент</a>
+      <a href="#head">Руководитель</a>
+      <a href="#manager">Менеджер</a>
+      <a href="#top">К началу</a>
+    </div>
+
+    <h1 id="top">О студенте и образовательной программе</h1>
+    <p>Данные загружаются из файла <code>data.json</code>.</p>
+
+    <h2 id="program">Образовательная программа</h2>
+    <div class="program-block" id="program-block"></div>
+
+    <h2 id="student">Информация о студенте</h2>
+    <div class="person-card" id="student-block"></div>
+
+    <h2 id="head">Руководитель профиля</h2>
+    <div class="person-card" id="head-block"></div>
+
+    <h2 id="manager">Менеджер образовательной программы</h2>
+    <div class="person-card" id="manager-block"></div>
+  </div>
+
+  <footer>© 2026 Архипова О.К. | Учебный проект</footer>
+
+  <script>
+    fetch('data.json')
+      .then(response => response.json())
+      .then(data => {
+        const program = data.program;
+        const student = data.student;
+
+        document.getElementById('program-block').innerHTML = `
+          <div class="person-info">
+            <h3>${program.name}</h3>
+            <p>${program.description}</p>
+            <p><a href="${program.link}" target="_blank" rel="noopener">Сайт образовательной программы</a></p>
+          </div>
+        `;
+
+        document.getElementById('student-block').innerHTML = `
+          <img src="${student.photo}" alt="Фото студента">
+          <div class="person-info">
+            <h3>${student.fullName}</h3>
+            <p>Группа: ${student.group}</p>
+            <p>Email: <a href="mailto:${student.email}">${student.email}</a></p>
+            <p>
+              <a href="${student.control1}" target="_blank" rel="noopener">Контрольная работа 1</a> ·
+              <a href="${student.control2}" target="_blank" rel="noopener">Контрольная работа 2</a>
+            </p>
+          </div>
+        `;
+
+        document.getElementById('head-block').innerHTML = `
+          <img src="${program.head.photo}" alt="Фото руководителя">
+          <div class="person-info">
+            <h3>${program.head.fullName}</h3>
+            <p>Руководитель профиля «Гейм-дизайн»</p>
+            <p>Email: <a href="mailto:${program.head.email}">${program.head.email}</a></p>
+            <p><a href="${program.head.page}" target="_blank" rel="noopener">Страница направления</a></p>
+          </div>
+        `;
+
+        document.getElementById('manager-block').innerHTML = `
+          <img src="${program.manager.photo}" alt="Фото менеджера">
+          <div class="person-info">
+            <h3>${program.manager.fullName}</h3>
+            <p>Менеджер образовательной программы «Дизайн»</p>
+            <p>Email: <a href="mailto:${program.manager.email}">${program.manager.email}</a></p>
+            <p><a href="${program.manager.page}" target="_blank" rel="noopener">Страница программы</a></p>
+          </div>
+        `;
+      })
+      .catch(err => {
+        document.getElementById('program-block').innerHTML = '<p>Ошибка загрузки данных из data.json</p>';
+        console.error(err);
+      });
+  </script>
+</body>
+</html>
